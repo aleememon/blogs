@@ -1,0 +1,38 @@
+Blog 1 Understanding Network Devices
+Link: https://understanding-network-devices.hashnode.dev/understanding-network-devices
+
+Blog 2 DNS Record Types Explained
+Link: https://dns-record-types-explained.hashnode.dev/dns-record-types-explained
+
+Blog 3 Getting Started with cURL
+Link: https://alimemon-getting-started-with-curl.hashnode.dev/getting-started-with-curl
+
+Blog 4 How DNS Resolution Works
+Link: https://alimemon-how-dns-resolution-works.hashnode.dev/how-dns-resolution-works
+
+Blog 5 Git for Beginners: Basics and Essential Commands 
+Link: https://git-basics-and-essential-concepts-for-beginners.hashnode.dev/git-for-beginners-basics-and-essential-commands
+
+Blog 6 Inside Git: How It Works and the Role of the .git Folder
+Link: https://the-role-of-git-folder.hashnode.dev/inside-git-how-it-works-and-the-role-of-the-git-folder
+
+Blog 7 Why Version Control Exists: The Pendrive Problem
+Link: https://aliememon-why-version-control-exists.hashnode.dev/why-version-control-exists-the-pendrive-problem
+
+Blog 8 TCP vs UDP: When to Use What, and How TCP Relates to HTTP
+Link: https://tcp-vs-udp-explanation.hashnode.dev/tcp-vs-udp-when-to-use-what-and-how-tcp-relates-to-http
+
+Blog 9 TCP Working: 3-Way Handshake & Reliable Communication
+Link: https://tcp-working-3-handshake-way.hashnode.dev/tcp-working-3-way-handshake-and-reliable-communication
+
+Blog 10 How a Browser Works: A Beginner-Friendly Guide to Browser Internals
+Link: https://how-a-browser-works-guide-to-browser.hashnode.dev/how-a-browser-works-a-beginner-friendly-guide-to-browser-internals
+
+Blog 11 Understanding HTML Tags and Elements
+Link: https://understanding-html-tags-elements.hashnode.dev/understanding-html-tags-and-elements
+
+Blog 12 CSS Selectors 101: Targeting Elements with Precision
+Link: https://css-selectors-101-elements.hashnode.dev/css-selectors-101-targeting-elements-with-precision
+
+Blog 13 Emmet for HTML: A Beginner’s Guide to Writing Faster Markup
+Link: https://emmet-for-html-beginner-guide-to-writing-faster-markup.hashnode.dev/emmet-for-html-a-beginners-guide-to-writing-faster-markup
